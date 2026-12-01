@@ -21,7 +21,6 @@
 <img src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-0D1117?style=flat-square" alt="Português"/>
 <img src="https://komarev.com/ghpvc/?username=FelipeBona&style=flat-square&color=00D9FF&label=profile+views" alt="Profile views"/>
 
-<sub>Bilingual profile — each section is written in English and Portuguese.<br/>Perfil bilíngue — cada seção está em inglês e em português.</sub>
 
 </div>
 
