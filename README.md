@@ -6,9 +6,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F87,100:00D9FF&height=200&section=header&text=Felipe%20Bona%20Regis%20Karmann&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Engineering%20Software%20%26%20Automation&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="Felipe Bona Regis Karmann — Full Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005F87,100:00D9FF&height=200&section=header&text=Felipe%20Bona%20Regis%20Karmann&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Engineering%20Software%20%26amp%3B%20Automation&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="Felipe Bona Regis Karmann — Full Stack Developer"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=700&color=00D9FF&center=true&vCenter=true&width=760&height=44&lines=Desktop+apps+%E2%80%A2+Web+portals+%E2%80%A2+Cloud+databases;Software+para+engenharia+estrutural;Turning+manual+workflows+into+software;Python+%E2%80%A2+PostgreSQL%2FSupabase+%E2%80%A2+TypeScript+%E2%80%A2+Rust" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=700&color=00D9FF&center=true&vCenter=true&width=760&height=44&lines=Desktop+apps+%E2%80%A2+Web+portals+%E2%80%A2+Cloud+databases;Software+para+engenharia+estrutural;Turning+manual+workflows+into+software;Python+%E2%80%A2+PostgreSQL%2FSupabase+%E2%80%A2+TypeScript+%E2%80%A2+Rust" alt="Typing animation"/>
 
 <p>
   <a href="https://www.linkedin.com/in/felipe-bona-regis-karmann-174943213/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -449,10 +449,10 @@ flowchart LR
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=FelipeBona&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&border_radius=10" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeBona&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&border_radius=10" alt="Top languages"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FelipeBona&theme=github_dark" alt="GitHub stats"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FelipeBona&theme=github_dark" alt="Top languages by commit"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=FelipeBona&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B00&currStreakLabel=00D9FF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=FelipeBona&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B00&currStreakLabel=00D9FF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
 
 <sub>🇺🇸 Public cards count only part of my work — most repositories are private.<br/>🇧🇷 Os cartões públicos mostram só parte do trabalho — a maioria dos repositórios é privada.</sub>
 
